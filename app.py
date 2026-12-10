@@ -14,8 +14,6 @@ from src.pipeline.train_pipeline import TrainPipeline
 from src.constant.application import *
 
 import warnings
-import utils.transport
-import utils.session
 warnings.filterwarnings('ignore')
 
 app = FastAPI()
